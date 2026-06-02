@@ -1,0 +1,41 @@
+import React from 'react'
+import { FaArrowRight } from "react-icons/fa";
+
+
+
+const Navbar = () => {
+
+
+  return (
+    <div className='bg-gray-200 flex justify-between py-4 px-48 items-center'>
+        <div>
+            <h1 className='text-2xl font-bold'>Lo<span className='text-orange-500'>go</span></h1>
+        </div>
+
+
+        <div>
+
+         <ul className='flex gap-12 text-lg text-blue-700'>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Projects</li>
+         </ul>
+        </div>
+
+
+        <div className=' flex gap-4'>
+            <button className='bg-gray-300 py-2 px-6 rounded-4xl text-black'>
+                mode change
+            </button>
+
+            <button className='bg-orange-500 py-2 px-6 rounded-4xl text-white flex items-center gap-2'>
+                Hire me
+                <FaArrowRight />
+            </button>
+        </div>
+    </div>
+  )
+}
+
+export default Navbar
