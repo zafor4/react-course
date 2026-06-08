@@ -16,10 +16,9 @@ const Navbar = () => {
         <div>
 
          <ul className='flex gap-12 text-lg text-blue-700'>
-            <li>Home</li>
-            <li>About</li>
-            <li>Services</li>
-            <li>Projects</li>
+            <li><a href='/'>Home</a></li>
+            <li><a href='/about'>About</a></li>
+            <li><a href='/contact'>Contact</a></li>
          </ul>
         </div>
 
