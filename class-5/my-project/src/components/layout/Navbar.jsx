@@ -24,15 +24,16 @@ const Navbar = () => {
 
 
         <div className=' flex gap-4'>
-            <button className='bg-gray-300 py-2 px-6 rounded-4xl text-black'>
-                mode change
-            </button>
+            <a href='/signup'
+             className='bg-gray-300 py-2 px-6 rounded-4xl text-black'>
+               Sign up
+            </a>
 
-            <button className='bg-orange-500 py-2 px-6 rounded-4xl text-white flex items-center gap-2'>
-                Hire me
+            <a href='/login' className='bg-orange-500 py-2 px-6 rounded-4xl text-white flex items-center gap-2'>
+                Log in
                 <FaArrowRight />
-            </button>
-        </div>
+            </a>
+    </div>
     </div>
   )
 }
